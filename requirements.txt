@@ -1,0 +1,35 @@
+# math lib numpy + torch
+numpy
+torch
+torchvision
+
+# Image loading & visualization
+pillow
+matplotlib
+
+# UMAP (installed as umap-learn, imported as `umap` for some reason)
+umap-learn
+
+# The CUB_200_2011 Dataset needs to be present in the same file folder.
+# more about the dataset can be found here: https://www.vision.caltech.edu/datasets/cub_200_2011/
+
+# --------------------------------------------------
+#INSTALL NOTES:
+
+# for python >= 3.8 
+#
+# Install PyTorch separately if you need CUDA:
+#    https://pytorch.org/get-started/locally/
+#
+#    Examples:
+#      CPU only:
+#        pip install torch torchvision
+#
+#      CUDA 11.8:
+#        pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#
+# 3. Then install remaining deps:
+#        pip install -r requirements.txt
+#
+# --------------------------------------------------
+
